@@ -98,20 +98,15 @@
     "affirmation": "",
     "verse": ""
   },
-    "recommended_reading": {
-    "id": "recommended_reading",
+  "recommended_reading": {
+    "id": "recommended_list",
     "title": "Libros que Recomendamos",
-    "titleStyle": "bold-italic",
     "body": [
       "Los siguientes libros nos han sido una verdadera bendición.",
-      "“He Visto La luz”\nde Betty J. Eadie",
-      "“Despertar a La luz”\nde Betty J. Eadie",
-      "“Eco en El Agua”\nde Betty J. Eadie",
-      "“Morir Para Ser Yo”\nde Anita Moorjani",
-      "“Humildad: La Belleza de La Santidad”\nde Andrew Murray",
-      "“Entrega Absoluta”\nde Andrew Murray",
-      "“El Amor Más Grande”\nde Madre Teresa",
-      "“Haz Algo Hermoso para Dios”\nde Madre Teresa"
+      "***“He Visto La luz”***\n***“Despertar a La luz”***\n***“Eco en El Agua”***\n\u2003\u2003de Betty J. Eadie",
+      "***“Morir Para Ser Yo”***\n\u2003\u2003de Anita Moorjani",
+      "***“Humildad: La Belleza de La Santidad”***\n***“Entrega Absoluta”***\n\u2003\u2003de Andrew Murray",
+      "***“El Amor Más Grande”***\n***“Haz Algo Hermoso para Dios”***\n\u2003\u2003de Madre Teresa"
     ]
   }
 }
